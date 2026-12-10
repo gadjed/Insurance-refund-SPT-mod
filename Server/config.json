@@ -1,5 +1,5 @@
 {
-  "DebugReturnSeconds": 60,
+  "DebugReturnSeconds": 0,
   "ReturnTimeOverrideSeconds": 3600,
   "RunIntervalSeconds": 60,
   "StorageTimeOverrideSeconds": 0,
